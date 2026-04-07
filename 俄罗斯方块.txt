@@ -253,7 +253,7 @@
             draw();
         });
         
-        // 开始游戏
+        // 开始游戏吧
         newPiece();
         setInterval(gameLoop, 500);
     </script>
